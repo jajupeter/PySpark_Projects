@@ -7,9 +7,8 @@ This repository showcases a curated collection of end-to-end **PySpark projects*
 
 ## 📂 Project Categories
 
-### 🔹 1. Basic Introduction
-
-#### 📘 [`Basic_introduction.ipynb`](./Basic_introduction.ipynb)  
+### 🔹 1. Basic Pysprak Introduction
+ 
 A beginner-friendly walkthrough of essential PySpark DataFrame operations, including:
 - Creating and reading DataFrames
 - Data schema inspection
@@ -20,14 +19,14 @@ A beginner-friendly walkthrough of essential PySpark DataFrame operations, inclu
 
 ### 📊 2. Exploratory Data Analysis (EDA)
 
-#### 📘 [`Filtering_sorting_Data.ipynb`](./Filtering_sorting_Data.ipynb)  
+
 Focused on building intuition with real-world tabular data:
 - Filtering rows based on conditions
 - Sorting by multiple columns
 - Summarizing statistics
 - Spark SQL for interactive querying
 
-#### 📘 [`Stock_market EDA.ipynb`](./Stock_market%20EDA.ipynb)  
+#### Stock Market EDA
 Time-series EDA using stock market data:
 - Handling nulls and missing values
 - Calculating rolling averages and volatility
@@ -37,30 +36,29 @@ Time-series EDA using stock market data:
 ---
 
 ### 🤖 3. Machine Learning Projects
-
-#### 🎯 [`Linear_regression_Pyspark.ipynb`](./Linear_regression_Pyspark.ipynb)  
-Regression modeling using PySpark MLlib:
+#### Regression modeling using PySpark MLlib:
 - Feature engineering with `VectorAssembler`
 - Train/test split
 - Performance metrics (RMSE, R²)
 - Example: predicting continuous outcomes such as price or salary
 
-#### 🌲 [`Random_Forest_classification.ipynb`](./Random_Forest_classification.ipynb)  
-Robust classification using Random Forest:
+#### Robust classification using Random Forest:
+
 - Categorical encoding with `StringIndexer`
 - Model training and predictions
 - Evaluation with confusion matrix & accuracy
 - Suitable for binary/multi-class problems
 
-#### 📉 [`customer_churn_classification_Pyspark.ipynb`](./customer_churn_classification_Pyspark.ipynb)  
-Churn prediction for customer retention analysis:
+#### Churn prediction for customer retention analysis: 
+
 - Decision Tree-based classification
 - Handling imbalanced datasets
 - Feature transformation
 - Evaluation with precision/recall
 
-#### 🎬 [`Recommendation_System_ML.ipynb`](./Recommendation_System_ML.ipynb)  
-Collaborative filtering using the ALS algorithm:
+#### ####
+Recommendation_System_ML:
+Recommendation_System_ML:
 - Matrix factorization for personalized suggestions
 - MovieLens-style dataset (userId, movieId, rating)
 - Top-N recommendations per user
